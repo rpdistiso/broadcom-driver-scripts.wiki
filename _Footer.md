@@ -1,0 +1,1 @@
+***If your card isn't listed here but is a BCM43xx try installing `brcmsmac` or `brcmfmac` or `wl`***
