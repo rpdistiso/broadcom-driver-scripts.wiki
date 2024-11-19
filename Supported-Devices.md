@@ -1,4 +1,7 @@
 For the following cards use `b43-install.sh`:
+* BCM4301 *Use `b43legacy`*
+* BCM4306 *Use `b43legacy`*
+* BCM4306/2 *Use `b43legacy`*
 * BCM4306/3
 * BCM4311 PCI-ID `14e4:4311 and 14e4:4312`
 * BCM4312
